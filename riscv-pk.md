@@ -2,11 +2,8 @@ root@fpga0:~# ./fesvr-zynq pk ~handong/github/riscv-tests/pkxf.rv -n xorSigmoidS
 X-FILES/DANA Info:
 
   Transaction Table Entries: 1
-
   Elements per Block:        4
-
   PEs:                       3
-
   Cache Entries:             2
 
 [INFO] Found binary point 14
