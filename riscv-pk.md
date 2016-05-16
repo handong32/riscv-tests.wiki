@@ -1,9 +1,14 @@
 root@fpga0:~# ./fesvr-zynq pk ~handong/github/riscv-tests/pkxf.rv -n xorSigmoidSymmetric-fixed.16bin -t xorSigmoidSymmetric-fixed.train -e100 -m10
 X-FILES/DANA Info:
+
   Transaction Table Entries: 1
+
   Elements per Block:        4
+
   PEs:                       3
+
   Cache Entries:             2
+
 [INFO] Found binary point 14
 size = 34
 elements_per_block: 4, num_valid: 1
